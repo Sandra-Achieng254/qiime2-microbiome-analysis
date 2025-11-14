@@ -11,26 +11,6 @@ The main goal of this workflow is to facilitate:
 - Alpha and beta diversity analyses
 - Visualization of microbiome composition
 
-## Repository Structure
-qiime2-microbiome-analysis/
-│
-├── README.md # Project description and instructions
-├── qiime2_workflow.sh # Master script to run the complete workflow
-├── environment.yml # Conda environment specification for QIIME2
-│
-├── scripts/ # Individual step scripts
-│ ├── 01_import.sh # Import raw reads into QIIME2 artifacts
-│ ├── 02_dada2.sh # Denoising and ASV inference
-│ ├── 03_taxonomy.sh # Taxonomic classification
-│ └── 04_diversity.sh # Alpha and beta diversity analysis
-│
-├── metadata/ # Sample metadata and manifest files
-│ ├── manifest.csv # Mapping of FASTQ files to sample IDs
-│ └── sample_metadata.tsv # Sample metadata with experimental variables
-│
-├── results/ # Output artifacts from QIIME2
-└── visuals/ # Figures, plots, and summaries
-
 ## Prerequisites
 
 - QIIME2 (tested with version 2025.4)
@@ -40,10 +20,12 @@ qiime2-microbiome-analysis/
 
 ## Setting Up the Environment
 conda env create -f environment.yml
+
 conda activate qiime2-2025.4
+
 qiime --help
 
-1. Clone this repository:
+## Clone this repository:
 
 ```bash
 git clone https://github.com/Sandra-Achieng254/qiime2-microbiome-analysis.git
