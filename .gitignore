@@ -1,0 +1,22 @@
+# QIIME2 / large artifacts
+*.qza
+*.qzv
+
+# Reference databases (big)
+databases/
+*.fa.gz
+*.fasta.gz
+
+# Raw data and exports (do not version)
+rawdata/
+demux-export/
+visuals/
+EN00010491_16SV3V4/
+
+# Common output folders
+results/
+tmp/
+logs/
+
+# OS clutter
+.DS_Store
