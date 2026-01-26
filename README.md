@@ -91,7 +91,7 @@ Raw sequencing data
     ├── Export of QIIME 2 artifacts
     ├── Import into R
     └── Custom visualization and interpretation
-
+```
 
 ## Prerequisites
 
