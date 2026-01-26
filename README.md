@@ -11,6 +11,7 @@ The main goal of this workflow is to facilitate:
 - Alpha and beta diversity analyses
 - Visualization of microbiome composition
 
+```text
 Raw sequencing data
 (FASTQ.gz; forward and reverse reads)
 │
@@ -90,7 +91,7 @@ Raw sequencing data
     ├── Export of QIIME 2 artifacts
     ├── Import into R
     └── Custom visualization and interpretation
-
+---
 
 ## Prerequisites
 
